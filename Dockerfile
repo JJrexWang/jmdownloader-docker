@@ -8,8 +8,8 @@
 ARG RUST_IMAGE=rust:1.88-bookworm
 ARG CADDY_VERSION=2.8.4
 ARG UPSTREAM_REPO=JJrexWang/jmdownloader-enhance
-ARG UPSTREAM_SHA=e3dd46169c21d03f39c664108ad12fe118666a98
-# 对应版本：jmdownloader-enhance v0.18.0-enhance.16（发现板块+在线阅读器+日志一键删除）
+ARG UPSTREAM_SHA=59e94fb04a81484f1014282a56e26d955e7977b0
+# 对应版本：jmdownloader-enhance v0.18.0-enhance.17（发现板块+在线阅读器+日志一键删除）
 
 FROM ${RUST_IMAGE} AS builder
 ARG UPSTREAM_REPO
